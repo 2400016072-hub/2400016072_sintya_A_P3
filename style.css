@@ -1,0 +1,123 @@
+ :root{
+    --accent-color: cadetblue;
+--accent-dark: #2a708e;
+--bg: #f6fbfc;
+--card: #ffffff;
+--muted: #6b7280;
+}
+*{box-sizing: border-box;margin: 0;padding: 0;}
+ body {
+            font-family: "Segoe UI", sans-serif;
+            background-color: var(--bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            color: var(--text);
+            transition: background 0.3s, color 0.3s;
+    }
+
+.wrap{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+        
+.container{
+    width: min(640px, 90%);
+    background: var(--card);
+    padding: 48px 36px;
+    border-radius: 12px;
+    box-shadow: 0 14px 28px rgba(15,30,50,0.08), 0 6px 12px rgba(15,30,50,0.04);
+    text-align: center;
+    transition: bakcground 0.3s ease;
+
+}
+
+.toolbar{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.toolbar select,
+.toolbar button{
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #f0f0f0;
+    cursor:pointer;
+    font-size: 14px;
+}
+
+.toolbar button:hover{
+    background: #e0e0e0;
+}
+
+.title{
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 24px;
+}
+
+.input-row{
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+#newtask{
+    flex: 1;
+    padding:12px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(44,130,171,0.25);
+}
+
+#addBtn{
+    flex: 1;
+    padding: 12ppx 14px;
+    border: none;
+    border-radius: 8px;
+    background: var(--accent);
+    background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--accent) 80%, black 20%));
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tasklist{
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.tasklist li{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 1px solid rgba(0,0,0,0.01);
+}
+
+.close{
+    color: red;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+body.dark{
+    --bg: #1f1f1f;
+    --card: #2a2a2a;
+    --text: #f0f0f0;
+}
+
+body.dark .toolbar select,
+body.dark .toolbar button{
+    background: #3a3a3a;
+    color: #f0f0f0;
+    border: 1px solid #555;
+}
